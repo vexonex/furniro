@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Furniro</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top py-3">
+            <div class="container py-1">
+                <a class="navbar-brand d-flex align-items-center" href="../index.html">
+                    <img src="../images/logo.png" alt="Furniro Logo" class="me-2" style="height: 32px;">
+                    <span class="fw-bold fs-3">Furniro</span>
+                </a>
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav gap-lg-5">
+                        <li class="nav-item"><a class="nav-link fw-medium" href="../index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium active" href="shop.html">Shop</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link fw-medium" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="d-none d-lg-flex align-items-center gap-md-5">
+                    <a href="#" class="text-dark"><i class="fa-regular fa-user fs-5"></i>!</a>
+                    <a href="#" class="text-dark"><i class="fa-solid fa-magnifying-glass fs-5"></i></a>
+                    <a href="#" class="text-dark"><i class="fa-regular fa-heart fs-5"></i></a>
+                    <a href="#" class="text-dark"><i class="fa-solid fa-cart-shopping fs-5"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="shop-banner d-flex align-items-center justify-content-center flex-column text-center">
+        <h1 class="fw-bold display-4 mb-2">Shop</h1>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="../index.html"
+                        class="text-decoration-none text-dark fw-bold">Home</a></li>
+                <li class="breadcrumb-item active fw-light" aria-current="page">Shop</li>
+            </ol>
+        </nav>
+    </section>
+
+
+    <section class="filter-bar py-4" style="background-color: #F9F1E7;">
+        <div class="container">
+            <div class="row align-items-center justify-content-between g-3">
+                <div class="col-md-auto d-flex align-items-center gap-4">
+                    <div class="d-flex align-items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-sliders"></i>
+                        <span>Filter</span>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <i class="fa-solid fa-border-all cursor-pointer"></i>
+                        <i class="fa-solid fa-list cursor-pointer"></i>
+                    </div>
+                    <div class="border-start border-2 border-dark ps-4 d-none d-lg-block">
+                        <span class="text-muted">Showing 1–16 of 32 results</span>
+                    </div>
+                </div>
+                <div class="col-md-auto d-flex align-items-center gap-4">
+                    <div class="d-flex align-items-center gap-3">
+                        <span>Show</span>
+                        <input type="text" class="form-control text-center" value="16"
+                            style="width: 55px; border-radius: 0;">
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <span>Short by</span>
+                        <select class="form-select" style="width: 150px; border-radius: 0;">
+                            <option selected>Default</option>
+                            <option>Price</option>
+                            <option>Newest</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div id="shop-product-grid" class="row g-4 mb-5"></div>
+
+            <nav aria-label="Page navigation" class="mt-5">
+                <ul class="pagination justify-content-center gap-4 border-0">
+                    <li class="page-item active"><a class="page-link border-0 rounded-3 px-4 py-3 fw-medium" href="#"
+                            style="background-color: #B88E2F; color: white;">1</a></li>
+                    <li class="page-item"><a class="page-link border-0 rounded-3 px-4 py-3 fw-medium" href="#"
+                            style="background-color: #F9F1E7; color: black;">2</a></li>
+                    <li class="page-item"><a class="page-link border-0 rounded-3 px-4 py-3 fw-medium" href="#"
+                            style="background-color: #F9F1E7; color: black;">3</a></li>
+                    <li class="page-item"><a class="page-link border-0 rounded-3 px-4 py-3 fw-medium" href="#"
+                            style="background-color: #F9F1E7; color: black;">Next</a></li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <section class="trust-badges py-5 my-5" style="background-color: #FAF3EA;">
+        <div class="container py-4">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 d-flex align-items-center gap-3">
+                    <img src="../images/trophy.png" alt="High Quality" style="width: 60px;">
+                    <div>
+                        <h5 class="fw-bold mb-1">High Quality</h5>
+                        <p class="text-muted mb-0">crafted from top materials</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 d-flex align-items-center gap-3">
+                    <img src="../images/guarantee.png" alt="Warranty" style="width: 60px;">
+                    <div>
+                        <h5 class="fw-bold mb-1">Warranty Protection</h5>
+                        <p class="text-muted mb-0">Over 2 years</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 d-flex align-items-center gap-3">
+                    <img src="../images/shipping.png" alt="Free Shipping" style="width: 60px;">
+                    <div>
+                        <h5 class="fw-bold mb-1">Free Shipping</h5>
+                        <p class="text-muted mb-0">Order over 150 $</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 d-flex align-items-center gap-3">
+                    <img src="../images/customer-support.png" alt="Support" style="width: 60px;">
+                    <div>
+                        <h5 class="fw-bold mb-1">24 / 7 Support</h5>
+                        <p class="text-muted mb-0">Dedicated support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pt-100 pb-3 border-top bg-white">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a href="../index.html">
+                        <h3 class="fw-bold" style="margin-bottom: 3rem; color: #000;">Funiro.</h3>
+                    </a>
+                    <p class="text-muted mb-0">400 University Drive Suite 200 Coral Gables, <br>FL 33134 USA</p>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="text-muted fw-normal" style="margin-bottom: 3rem;">Links</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-5">
+                        <li><a href="../index.html" class="text-decoration-none text-dark fw-medium">Home</a></li>
+                        <li><a href="shop.html" class="text-decoration-none text-dark fw-medium">Shop</a></li>
+                        <li><a href="blog.html" class="text-decoration-none text-dark fw-medium">Blog</a></li>
+                        <li><a href="contact.html" class="text-decoration-none text-dark fw-medium">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="text-muted fw-normal" style="margin-bottom: 3rem;">Help</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-5">
+                        <li><a href="#" class="text-decoration-none text-dark fw-medium">Payment Options</a></li>
+                        <li><a href="#" class="text-decoration-none text-dark fw-medium">Returns</a></li>
+                        <li><a href="#" class="text-decoration-none text-dark fw-medium">Privacy Policies</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-muted fw-normal" style="margin-bottom: 3rem;">Newsletter</h6>
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control border-0 border-2-bottom rounded-0 px-0"
+                            placeholder="Enter Your Email Address">
+                        <button
+                            class="btn btn-link text-dark text-decoration-none border-2-bottom rounded-0 fw-bold p-0">SUBSCRIBE</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-5 opacity-25">
+            <div class="text-dark">
+                2023 furino. All rights reserved
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
